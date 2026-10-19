@@ -1,8 +1,8 @@
 ---
 title: 'Braking protons at the EIC: from invisible meson decay to new physics searches'
 summary: >-
-  We investigate invisible final states in coherent exclusive electroproduction at the Electron-Ion Collider (EIC), where the characteristic signal is a forward proton with reduced energy and little additional detector activity. Focusing on neutral mesons with highly suppressed invisible Standard Model decays and on invisibly decaying gluon-coupled axion-like particles, we find that the EIC could improve existing bounds on invisible decays by up to four orders of magnitude while probing ALPs in the 0.1-2 GeV mass range.
-venue: 'Accepted in Phys. Rev. Lett.'
+  We study searches for invisible meson decays and axion-like particles at the Electron-Ion Collider (EIC), using a proton that loses energy with little other detector activity as the signal. With baseline detector performance and conservative background estimates, the EIC could improve sensitivity to several invisible meson decays by factors of 4-40. Further background suppression and detector optimization could extend the reach to branching fractions of 4 &times; 10<sup>-11</sup> and to invisibly decaying axion-like particles with masses of 0.1-2 GeV.
+venue: 'Phys. Rev. Lett. 137 (2026) 131804'
 
 tags:
   - phenomenology
