@@ -121,5 +121,3 @@ social:
 highlight_name: false
 ---
 I am a theoretical physicist exploring the boundaries of the Standard Model of particle physics and the Lambda cold dark matter model of cosmology. My approach integrates a wide spectrum of methods, ranging from traditional model building in Quantum Field Theory to Quantum Information Theory and interpretable Artificial Intelligence.
-
-[Summary of scientific achievements](/uploads/scientific_achievements.pdf)
